@@ -3,6 +3,8 @@ Here are some basic rules/recommendations
 ## Rule Number 1
 For CoffeeScript, use soft-tabs; 2 spaces wide. This is important, since CoffeeScript relies on significant whitespace.
 
+Before you start to object, see what [CoffeeScript's own wiki says on the subject](https://github.com/jashkenas/coffee-script/wiki/Style-Guide)
+
 And **never mix tabs and soft-tabs in the same file!** You will be called mean names if you do (and so will CoffeeScript's compiler, no doubt).
 
 ## Rule Number 1 (because it's just as important)
