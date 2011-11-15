@@ -10,7 +10,8 @@ And **never mix tabs and soft-tabs in the same file!** You will be called mean n
 ## Rule Number 1 (because it's just as important)
 Write tests - and run them. Often.
 
-## Naming Conventions (CoffeeScript & JavaScript)
+## CoffeeScript/JavaScript
+### Naming Conventions
 Naming conventions follow standard Java conventions:
 
 - Class names are written as UpperCamelCase nouns, e.g. `SomeFancyThing` and `XMLParser`
@@ -19,11 +20,11 @@ Naming conventions follow standard Java conventions:
 - Variables and namespaces are written as lowerCamelCase, e.g. `config` and `fileCaching`
 
 Be descriptive in naming things, but don't overdo it. `JSON.parse` is just as clear as `JSONParserModule.parseJSONFunction`.  
-As a corollary to the above: It's recommended you use the full name `jQuery` rather than `$` when writing code against the [jQuery library](http://jquery.com).
+As a corollary to the above: It's recommended you use the full name `jQuery` rather than `$` when writing code against the [jQuery library](http://jquery.com). The dollar sign is used by many other libraries, so removes any ambiguity `jQuery`.
 
 And use English names for everything.
 
-## General Coding Style (CoffeeScript/JavaScript)
+### General Coding Style
 - Keep your code's public interface as clean as possible - don't expose helper functions and variables that are useless to the outside world (learn to love closures)
 - Namespace functions and variables in objects instead of using name-prefixes. I.e. use `page.dom.insert` instead of `pageDOMinsert`. Never use both namespacing and prefixing.
 - DRY: Don't repeat yourself. If you find yourself about to copy/paste code, then stop coding, slap yourself (optional), and realize you weren't thinking straight.
@@ -35,7 +36,7 @@ And use English names for everything.
         # CHANGED: Something has been changed in a way that's important for others to know about,
                    e.g. deprecated functions and such
 
-- Never trust JavaScript type coercion, and...
+- Never trust JavaScript type coercion, and…
 - Throw a `TypeError` rather than doing type coercion, when types really matter
 
         # Bad, unless you truly intend to do type coercion
@@ -60,9 +61,9 @@ And use English names for everything.
           return false unless a > b
           # ... lots of code
 
-## CoffeeScript Style
+### CoffeeScript Style
 - Avoid overly complex `unless` statements like `unless xyz isnt false and abc? then ...`
-- When in doubt, use curly brackets around object literals (especially if it improves readability)
+- When in doubt, use parentheses for function calls, and curly brackets around object literals (especially if it improves readability). If you're still in doubt, compile the code and check it.
 - Use CoffeeScript's `@` symbol - _except_ if it's by itself. Just looks weird
 
         # lol, wut?
@@ -73,7 +74,7 @@ And use English names for everything.
         value = @value
         scope = this
 
-- For "class level" members, use `this.` instead of `@` to help distinguish them from instance members:
+- For "class level" methods, use `this.` instead of `@` to help distinguish them from instance members:
 
         class Monkey
           # class method
@@ -105,12 +106,12 @@ And use English names for everything.
 
 ## HTML Style
 - Semantics matter!
-- For custom attributes, use the `data-` namespace.
+- For custom attributes, use the `data-` prefix to keep things valid. Don't make stuff up.
 - [Check your work](http://validator.w3.org/).
 - Chek UR spellign, to. The HTML is what the end-users will see.
 - And again: English names for everything.
 
 ## Commits
-- Commit often (and remember to push)
-- Commit messages should begin with a verb, e.g. "Updated …", "Fixed …", "Added …"
+- Commit often (and remember to push).
+- Commit messages should begin with a verb, e.g. "Updated …", "Fixed …", "Added …", etc.
 - Use English for commit messages
