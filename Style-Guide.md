@@ -19,20 +19,20 @@ Naming conventions follow standard Java conventions:
 - Constants (or pseudo-constants, since JavaScript doesn't have real constants), are written as `ALL_UPPERCASE_WITH_UNDERSCORES`
 - Variables and namespaces are written as lowerCamelCase, e.g. `config` and `fileCaching`
 
+Use English names for everything.
+
 Be descriptive in naming things, but don't overdo it. `JSON.parse` is just as clear as `JSONParserModule.parseJSONFunction`.  
 As a corollary to the above: It's recommended you use the full name `jQuery` rather than `$` when writing code against the [jQuery library](http://jquery.com). The dollar sign is used by many other libraries, so removes any ambiguity `jQuery`.
-
-And use English names for everything.
 
 ### General Coding Style
 - Keep your code's public interface as clean as possible - don't expose helper functions and variables that are useless to the outside world (learn to love closures)
 - Namespace functions and variables in objects instead of using name-prefixes. I.e. use `page.dom.insert` instead of `pageDOMinsert`. Never use both namespacing and prefixing.
-- DRY: Don't repeat yourself. If you find yourself about to copy/paste code, then stop coding, slap yourself (optional), and realize you weren't thinking straight.
-- Comment your code. Not just for yourself, but so *someone else* can figure it out too. Inline documentation is parsed by [Docco](http://jashkenas.github.com/docco/), by the way.
+- DRY: Don't repeat yourself. If you find yourself about to copy/paste code, then stop coding, slap yourself (optional but recommended), and realize you weren't thinking straight.
+- Comment your code. Not just for yourself, but so *someone else* can figure it out too. Inline documentation is parsed by [Docco](http://jashkenas.github.com/docco/), by the way, so write your documentation so it's compatible with that.
 - Use comment labels (`TODO`, `FIXME`, `CHANGED`) where appropriate:
 
-        # FIXME:   Something that definitely needs fixing
-        # TODO:    Something that may need fixing/refactoring/more work, but is low priority
+        # FIXME: The code below needs fixing, because ...
+        # TODO: The code below _may_ need fixing/refactoring/more work, but is low priority
         # CHANGED: Something has been changed in a way that's important for others to know about,
                    e.g. deprecated functions and such
 
@@ -60,6 +60,8 @@ And use English names for everything.
         someFunction = (a, b) ->
           return false unless a > b
           # ... lots of code
+
+- Check your code for stray calls to "console.log()" or (God forbid) "alert()"
 
 ### CoffeeScript Style
 - Avoid overly complex `unless` statements like `unless xyz isnt false and abc? then ...`
