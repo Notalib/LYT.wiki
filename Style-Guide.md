@@ -62,11 +62,7 @@ As a corollary to the above: It's recommended you use the full name `jQuery` rat
           # ... lots of code
 
 - Check your code for stray calls to `console.log()` or (God forbid) `alert()`
-- Since JavaScript doesn't support constants, use empty objects instead. E.g.
-
-        SOME_CONSTANT = {}
-
-Since it's an object, if can be strictly _and_ weakly tested for equality, without JS' coercion causing false positives.
+- Since JavaScript doesn't support constants, use empty objects instead (e.g. `SOME_CONSTANT = {}`). Since objects are passed by reference, they can be strictly _and_ weakly tested for equality without JS' coercion causing false positives.
 
 ### CoffeeScript Style
 - Avoid overly complex `unless` statements like `unless xyz isnt false and abc? then ...`
