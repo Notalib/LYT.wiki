@@ -7,7 +7,7 @@ Before you start to object, see what [CoffeeScript's own wiki says on the subjec
 
 And **never mix tabs and soft-tabs in the same file!** You will be called mean names if you do (and so will CoffeeScript's compiler, no doubt).
 
-## Rule Number 1 (because it's just as important)
+## Rule Number 1 (yes, 1 again. Because it's just as important)
 Write tests - and run them. Often.
 
 ## CoffeeScript/JavaScript
@@ -28,7 +28,7 @@ As a corollary to the above: It's recommended you use the full name `jQuery` rat
 - Keep your code's public interface as clean as possible - don't expose helper functions and variables that are useless to the outside world (learn to love closures)
 - Namespace functions and variables in objects instead of using name-prefixes. I.e. use `page.dom.insert` instead of `pageDOMinsert`. Never use both namespacing and prefixing.
 - DRY: Don't repeat yourself. If you find yourself about to copy/paste code, then stop coding, slap yourself (optional but recommended), and realize you weren't thinking straight.
-- Comment your code. Not just for yourself, but so *someone else* can figure it out too. Inline documentation is parsed by [Docco](http://jashkenas.github.com/docco/), by the way, so write your documentation so it's compatible with that.
+- Comment your code. Not just for yourself, but so *someone else* can figure it out too. Inline documentation is parsed by [Docco](http://jashkenas.github.com/docco/), by the way, so write your documentation so it's compatible with that (i.e. use [Markdown syntax](http://daringfireball.net/projects/markdown/)).
 - Use comment labels (`TODO`, `FIXME`, `CHANGED`) where appropriate:
 
         # FIXME: The code below needs fixing, because ...
@@ -61,7 +61,12 @@ As a corollary to the above: It's recommended you use the full name `jQuery` rat
           return false unless a > b
           # ... lots of code
 
-- Check your code for stray calls to "console.log()" or (God forbid) "alert()"
+- Check your code for stray calls to `console.log()` or (God forbid) `alert()`
+- Since JavaScript doesn't support constants, use empty objects instead. E.g.
+
+        SOME_CONSTANT = {}
+
+Since it's an object, if can be strictly _and_ weakly tested for equality, without JS' coercion causing false positives.
 
 ### CoffeeScript Style
 - Avoid overly complex `unless` statements like `unless xyz isnt false and abc? then ...`
