@@ -1,4 +1,6 @@
-# What you need (Besides `git`)
+# What You Need
+Besides git, you'll need:
+
 1. [The node.js JavaScript runtime](http://nodejs.org).
 2. [The CoffeeScript compiler](http://coffeescript.org) which also includes the `cake` utility.
 3. [The Compass CSS framework](http://compass-style.org) (optional).
