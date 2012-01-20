@@ -5,7 +5,7 @@ Besides git, you'll need:
 2. [The CoffeeScript compiler](http://coffeescript.org) which also includes the `cake` utility.
 3. [The Compass CSS framework](http://compass-style.org) (optional).
 
-Note that without Compass, you won't be able to compile SASS files to CSS, so some build tasks (i.e. `cake app` and `cake sass`) will fail.
+Note that without Compass, you won't be able to compile SASS files to CSS, so some build tasks (i.e. `cake app` and `cake sass`) will fail, but everything else will work.
 
 ## CoffeeScript
 ### Mac OS X/Linux
