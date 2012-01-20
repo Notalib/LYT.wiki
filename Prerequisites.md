@@ -31,4 +31,4 @@ No idea. Have fun!
 1. Install Node.js using the installer from [nodejs.org](http://nodejs.org)
 2. Install [npm](http://npmjs.org): `$ curl http://npmjs.org/install.sh | sh` and hitting the return key
 3. Install [CoffeeScript](http://coffeescript.org): `$ npm install --global coffee-script`
-4. Install [The Compass CSS framework](http://compass-style.org): `$ gem update --system && gem install compass`
+4. Install [Compass](http://compass-style.org): `$ gem update --system && gem install compass`
