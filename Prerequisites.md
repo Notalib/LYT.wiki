@@ -4,8 +4,9 @@ Besides git, you'll need:
 1. [The node.js JavaScript runtime](http://nodejs.org).
 2. [The CoffeeScript compiler](http://coffeescript.org) which also includes the `cake` utility.
 3. [The Compass CSS framework](http://compass-style.org) (optional).
+4. [The Docco documentation generator](http://jashkenas.github.com/docco/) (optional).
 
-Note that without Compass, you won't be able to compile SASS files to CSS, so some build tasks (i.e. `cake app` and `cake sass`) will fail, but everything else will work.
+Note that without Compass, you won't be able to compile SASS files to CSS, so some build tasks (i.e. `cake app` and `cake sass`) will fail. Without Docco, you won't be able to generate HTML docs, so `cake docs` will fail.
 
 ## CoffeeScript
 ### Mac OS X/Linux
@@ -32,3 +33,4 @@ No idea. Have fun!
 2. Install [npm](http://npmjs.org): `$ curl http://npmjs.org/install.sh | sh` and hitting the return key
 3. Install [CoffeeScript](http://coffeescript.org): `$ npm install --global coffee-script`
 4. Install [Compass](http://compass-style.org): `$ gem update --system && gem install compass`
+5. Install [Docco](http://jashkenas.github.com/docco/): `$ sudo npm install docco` (requires your password)
