@@ -10,7 +10,7 @@ Note that without Compass, you won't be able to compile SASS files to CSS, so so
 
 ## CoffeeScript & Docco
 ### Mac OS X
-If you use the pre-made Node.js installer, it should also install [npm - the Node Package Manager](http://npmjs.org). You can then use npm to install CoffeeScript and Docco. Check their sites for installation instructions.
+If you use the pre-made Node.js installer, it should also install [npm](http://npmjs.org) - the node.js package manager. You can then use npm to install CoffeeScript and Docco. Check their sites for installation instructions.
 
 ### Windows
 Well, not I don't know exactly, but [this StackOverflow answer](http://stackoverflow.com/questions/2879401/how-can-i-compile-coffeescript-from-net/3036538#3036538) seems a good place to start. Don't know about Docco, though.
