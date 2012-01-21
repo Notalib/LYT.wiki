@@ -27,7 +27,9 @@ No idea. Have fun!
 ------------
 
 # Installing Everything on Mac OS X
-**NOTE** I'm writing this in the past, so check the sites for updates. This is just here for reference. `$ ...` means that it's a Terminal command, i.e. type everything after the `$` into the Terminal and hit the return key.
+**NOTE** I'm writing this in the past, so check the sites for updates. This is just here for reference.
+
+`$ ...` means that it's a Terminal command, i.e. type everything after the `$` into the Terminal and hit the return key.
 
 1. Install Node.js using the installer from [nodejs.org](http://nodejs.org) which should also install npm
 2. Install [CoffeeScript](http://coffeescript.org): `$ npm install --global coffee-script`
