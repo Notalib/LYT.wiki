@@ -14,6 +14,7 @@ If you use the pre-made Node.js installer, it should also install [npm](http://n
 
 ### Windows
 Well, not I don't know exactly, but [this StackOverflow answer](http://stackoverflow.com/questions/2879401/how-can-i-compile-coffeescript-from-net/3036538#3036538) seems a good place to start. Don't know about Docco, though.
+Check also [Building CoffeeScript with Sublime on Windows](http://kevinpelgrims.wordpress.com/)
 
 ## Compass (optional)
 For Compass, you'll need [Ruby](http://www.ruby-lang.org/en/) and [RubyGems](http://rubygems.org/) installed.
