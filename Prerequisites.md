@@ -52,3 +52,8 @@ No idea. Have fun!
 4. Install `docco`:
 
   npm install -g docco
+
+5. Install `compass`:
+
+  sudo apt-get install libcompass-ruby
+
