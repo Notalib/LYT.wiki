@@ -51,6 +51,7 @@ No idea. Have fun!
 
 4. Install `docco`:
 
+  apt-get install python-pygments
   npm install -g docco
 
 5. Install `compass`:
