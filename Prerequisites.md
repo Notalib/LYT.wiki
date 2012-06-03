@@ -36,3 +36,19 @@ No idea. Have fun!
 2. Install [CoffeeScript](http://coffeescript.org): `$ npm install --global coffee-script`
 3. Install [Compass](http://compass-style.org): `$ gem update --system && gem install compass`
 4. Install [Docco](http://jashkenas.github.com/docco/): `$ sudo npm install docco` (requires your password)
+
+# Installing Everything on debian
+
+1. Get `nvm` and use it to [download, compile and install Node.js](https://github.com/creationix/nvm).
+
+2. Install `npm`:
+
+  curl http://npmjs.org/install.sh | sh
+
+3. Install coffeescript using npm:
+
+  npm install -g coffee-script
+
+4. Install `docco`:
+
+  npm install -g docco
