@@ -1,1 +1,1 @@
-Welcome to the LYT wiki!
+https://github.com/Notalib/LYT/wiki/Style-Guide
