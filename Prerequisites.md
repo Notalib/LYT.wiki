@@ -43,16 +43,16 @@ No idea. Have fun!
 
 2. Install `npm`:
 
-  curl http://npmjs.org/install.sh | sh
+  `$ curl http://npmjs.org/install.sh | sh`
 
 3. Install coffeescript using npm:
 
-  npm install -g coffee-script
+  `$ npm install -g coffee-script`
 
 4. Install `docco`:
 
-  apt-get install python-pygments
+  `$ apt-get install python-pygments`
 
-  npm install -g docco
+  `$ npm install -g docco`
 
 5. Install `compass` using rubygems (`gem install compass`).
