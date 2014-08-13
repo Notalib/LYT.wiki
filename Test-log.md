@@ -9,6 +9,7 @@ Url: test.m.e17.dk/lyt-2.2.0_005/
 | Windows 7 | Chrome ? | -      | @everhoej | 2014-08-11 | Minor  |
 | Windows 7 | IE 10    | -      | @everhoej |            |        |
 | Windows 7 | IE 11    | -      | @kkn      |            |        |
+| Android 4.4.2 | Chrome   | -      | @krw      |            |        |
 
 # Field guid
 
