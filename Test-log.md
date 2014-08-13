@@ -1,13 +1,16 @@
 # http://test.m.e17.dk/lyt-2.2.0_005/
 
-| OS            | Browser              | Reader   | Tester     | Completed  | Errors    |
-| ---------     | --------             | ------   | ---------  |:----------:| ------    |
-| Windows 7     | Chrome 36.0.1985.125 | -        | @everhoej  | 2014-08-11 | Minor     |
-| Windows 7     | IE 10                | -        | @everhoej  | 2014-08-11 | Blocking  |
-| Windows 7     | IE 11                | -        | @kkn       |            |           |
-| Android 4.4.2 | Chrome               | -        | @krw       |            |           |
-| iOS iPhone    | Safari               | -        | @everhoej  |            |           |
-| Android 4.4.2 | Egen browser         | -        | @krw       |            |           |
+| OS             | Browser              | Reader   | Tester     | Completed  | Errors    |
+| ---------      | --------             | ------   | ---------  |:----------:| ------    |
+| Windows 7      | Chrome 36.0.1985.125 | -        | @everhoej  | 2014-08-11 | Minor     |
+| Windows 7      | IE 10                | -        | @everhoej  | 2014-08-11 | Blocking  |
+| Windows 7      | IE 11                | -        | @kkn       |            |           |
+| Android 4.4.2  | Chrome               | -        | @krw       |            |           |
+| iOS iPhone     | Safari               | -        | @everhoej  |            |           |
+| Android 4.4.2  | Stock                | -        | @krw       |            |           |
+| Android 4.2.2* | Stock                | -        | @mzedeler  |            |           |
+
+*: Samsung Galaxy SII (GT-I9100).
 
 # Field guide
 
