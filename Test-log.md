@@ -7,7 +7,7 @@
 | Windows 7      | IE 11                | -        | @kkn       | 2014-08-13 |None       |
 | Android 4.4.2  | Chrome               | -        | @krw       |            |           |
 | iOS iPhone     | Safari               | -        | @everhoej  |            |           |
-| Android 4.4.2  | Stock                | -        | @krw       |            |           |
+| Android 4.0.3  | Stock                | -        | @krw       |            |           |
 | Android 4.2.2* | Stock                | -        | @mzedeler  |            |           |
 
 
