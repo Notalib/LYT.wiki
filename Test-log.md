@@ -10,6 +10,7 @@
 | Android 4.4.2  | Stock                | -        | @krw       |            |           |
 | Android 4.2.2* | Stock                | -        | @mzedeler  |            |           |
 
+
 *: Samsung Galaxy SII (GT-I9100).
 
 # Field guide
