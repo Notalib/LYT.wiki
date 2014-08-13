@@ -6,6 +6,7 @@
 | Windows 7     | IE 10                | -        | @everhoej  | 2014-08-11 | Blocking  |
 | Windows 7     | IE 11                | -        | @kkn       |            |           |
 | Android 4.4.2 | Chrome               | -        | @krw       |            |           |
+| iOS iPhone    | Safari               | -        | @everhoej  |            |           |
 
 # Field guide
 
