@@ -7,6 +7,7 @@
 | Windows 7     | IE 11                | -        | @kkn       |            |           |
 | Android 4.4.2 | Chrome               | -        | @krw       |            |           |
 | iOS iPhone    | Safari               | -        | @everhoej  |            |           |
+| Android 4.4.2 | Egen browser         | -        | @krw       |            |           |
 
 # Field guide
 
