@@ -1,8 +1,4 @@
-# lyt-2.2.0_006
-
-Url: test.m.e17.dk/lyt-2.2.0_005/
-
-## Test log
+# http://test.m.e17.dk/lyt-2.2.0_005/
 
 | OS            | Browser              | Reader   | Tester     | Completed  | Errors    |
 | ---------     | --------             | ------   | ---------  |:----------:| ------    |
