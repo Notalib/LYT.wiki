@@ -2,13 +2,14 @@
 
 | OS             | Browser              | Reader   | Tester     | Completed  | Errors    |
 | ---------      | --------             | ------   | ---------  |:----------:| ------    |
-| Windows 7      | Chrome 36.0.1985.125 | -        | @everhoej  | 2014-08-11 | Minor     |
-| Windows 7      | IE 10                | -        | @everhoej  | 2014-08-11 | Blocking  |
+| Windows 7      | Chrome 36.0.1985.125 | -        | @everhoej  | 2014-08-13 | Minor     |
+| Windows 7      | IE 10                | -        | @everhoej  | 2014-08-13 | Blocking  |
 | Windows 7      | IE 11                | -        | @kkn       | 2014-08-13 |None       |
 | Android 4.4.2  | Chrome               | -        | @krw       |            |           |
-| iOS iPhone     | Safari               | -        | @everhoej  |            |           |
+| iOS iPhone     | Safari               | -        | @everhoej  | 2014-08-14 | Blocking  |
 | Android 4.0.3  | Stock                | -        | @krw       |            |           |
 | Android 4.2.2* | Stock                | -        | @mzedeler  |            |           |
+| Mac OS         | Chrome               | -        | @everhoej  |            |           |
 
 
 *: Samsung Galaxy SII (GT-I9100).
