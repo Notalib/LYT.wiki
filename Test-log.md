@@ -4,6 +4,7 @@
 | ---------      | --------             | ------   | ---------  |:----------:| ------    |
 | Windows 7      | Chrome 36.0.1985.143 | -        | @everhoej  | 2014-08-18 | None      |
 | iOS Ipad       | Safari | -        | @krw | 2014-08-18 | None      |
+| Windows 7       | Explorer 11| -        | @krw |  | |
 
 
 # http://test.m.e17.dk/lyt-2.2.0_005/
