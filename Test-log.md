@@ -1,5 +1,10 @@
-# http://test.m.e17.dk/lyt-2.2.0_005/
+# http://test.m.e17.dk/lyt-2.2.0_007/
 
+| OS             | Browser              | Reader   | Tester     | Completed  | Errors    |
+| ---------      | --------             | ------   | ---------  |:----------:| ------    |
+| Windows 7      | Chrome 36.0.1985.143 | -        | @everhoej  | 2014-08-18 | None      |
+
+# http://test.m.e17.dk/lyt-2.2.0_005/
 | OS             | Browser              | Reader   | Tester     | Completed  | Errors    |
 | ---------      | --------             | ------   | ---------  |:----------:| ------    |
 | Windows 7      | Chrome 36.0.1985.125 | -        | @everhoej  | 2014-08-13 | Minor     |
@@ -10,7 +15,7 @@
 | Android 4.0.3  | Stock                | -        | @krw       |            |           |
 | Android 4.2.2* | Stock                | -        | @mzedeler  | 2014-08-14 | Minor     |
 | Mac OS         | Chrome               | -        | @everhoej  | 2014-08-14 | None      |
-| Windows 7      | Chrome 36.0.1985.143 | -        | @everhoej  |            |           |
+
 
 
 *: Samsung Galaxy SII (GT-I9100) - only some of the playback functions tested.
