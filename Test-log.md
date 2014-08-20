@@ -2,8 +2,8 @@
 
 | OS             | Browser              | Reader   | Tester     | Completed  | Errors    |
 | ---------      | --------             | ------   | ---------  |:----------:| ------    |
-| Windows 7      | Chrome 36.0.1985.143 | -        | @everhoej  | 2014-08-   |           |
-| Windows 7      | IE 10                | -        | @everhoej  | 2014-08-20 |   None    |
+| Windows 7      | Chrome 36.0.1985.143 | -        | @everhoej  | 2014-08-   | None      |
+| Windows 7      | IE 10                | -        | @everhoej  | 2014-08-20 | None      |
 
 
 
