@@ -4,6 +4,7 @@
 | ---------      | --------             | ------   | ---------  |:----------:| ------    |
 | Windows 7      | Chrome 36.0.1985.143 | -        | @everhoej  | 2014-08-20 | None      |
 | Windows 7      | IE 10                | -        | @everhoej  | 2014-08-20 | None      |
+| iOS iPhone     | Safari               | -        | @everhoej  | 2014-08-20 | None      |
 
 
 
