@@ -1,6 +1,6 @@
 # Design document for LYT 3
 
-*Revision 2.*
+*Revision 3.*
 
 LYT 3 is intended to be a hybrid app that can either run in a browser using JavaScript and some HTML5 elements or as an app on either iOS or Android. This is accomplished by keeping much of the complex logic in JavaScript, using a small native "shell" on the two platforms that provides various basic services. Those services are exposed in JavaScript through an API, hereafter named the native bridge API.
 
@@ -8,7 +8,7 @@ LYT 3 is intended to be a hybrid app that can either run in a browser using Java
 ## Native bridge API
 
 
-### setBook(bookData)
+###`setBook(bookData)`
 
 Saves a simplified bookData structure for the provided bookId.
 
@@ -39,7 +39,7 @@ bookData:
       ]
 
 
-### clearBook(bookId)
+### `clearBook(bookId)`
 
 Removes bookdata structure for the provided bookId from native app. This call will also remove any related cache files.
 
@@ -47,7 +47,7 @@ Possible errors:
  * No such book.
 
 
-### getBooks()
+### `getBooks()`
 
 Returns the list of books that has been provided by setBook() above:
 
@@ -62,7 +62,7 @@ Returns the list of books that has been provided by setBook() above:
 <cached> is just a boolean.
 <offset> is what the device thinks is the current offset for the book. This may be different from backend, as one or more books may have been played while the phone was offline.
 
-### play(bookId, offset)
+### `play(bookId, offset)`
 
 Starts playback of the book with the provided bookId at the given offset.
 
@@ -77,12 +77,12 @@ Events:
  * End.
 
 
-### stop()
+### `stop()`
 
 Stops any playback in progress. It is not an error to call this if no playback is in progress.
 
 
-### cacheBook(bookId)
+### `cacheBook(bookId)`
 
 Downloads book for offline playback.
 
@@ -95,15 +95,14 @@ Events:
  * Download completed.
 
 
-### clearBookCache(bookId)
+### `clearBookCache(bookId)`
 
 Clears cached data for the provided bookId.
 
 Possible errors:
  * No such book.
 
-
-### getEvents()
+### `getEvents()`
 
 Polling mechanism for getting events provided by the native bridge API. This is provided because it is impossible for the native app to broadcast normal JavaScript events. The events described in the methods above are available through this call.
 
