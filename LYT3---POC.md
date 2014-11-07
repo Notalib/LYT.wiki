@@ -54,11 +54,13 @@ Returns the list of books that has been provided by setBook() above:
     [
       {
          'id': <book id>,
+         'offset': <offset>,
          'cached': <cached>
       }
     ]
 
 <cached> is just a boolean.
+<offset> is what the device thinks is the current offset for the book. This may be different from backend, as one or more books may have been played while the phone was offline.
 
 ### play(bookId, offset)
 
@@ -121,5 +123,53 @@ Returns a list with the following structure:
 
 This event is sent approximately every 100ms while playing. It should contain the following data:
 
- * Name of file currently playing.
- * Offset in file.
+ **Name**: `play-time-update`
+
+ **Param 1**: `bookId`
+
+ **Param 2**: `offset`
+___
+
+#### End
+
+This event is sent when the book has come to an end.
+
+**Name**: `play-end`
+
+**Param 1**: `bookId`
+
+---
+
+#### Download progress
+
+This event is sent every second.
+
+**Name**: `download-progress`
+
+**Param 1**: `bookId`
+
+**Param 2**: `percentage of entire download`
+
+---
+
+#### Download failed
+
+This event is sent when the download fails. This does not mean that the download was interrupted, but that the book, for some reason, could not be downloaded.
+
+**Name**: `download-failed`
+
+**Param 1**: `book id`
+
+**Param 2**: `reason`
+
+---
+
+#### Download completed
+
+This event is sent when the download is completed.
+
+**Name**: `download-completed`
+
+**Param 1**: `bookId`
+
+**Param 2**: `timestamp`
