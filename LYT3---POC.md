@@ -1,4 +1,4 @@
-# Design document for LYT 3
+## Design document for LYT 3
 
 *Revision 3.*
 
