@@ -116,9 +116,9 @@ Returns a list with the following structure:
 <parameter 1> and so on are optional. <event name> is mandatory.
 
 
-### Events
+## Events
 
-#### Timeupdate
+### Timeupdate
 
 This event is sent approximately every 100ms while playing. It should contain the following data:
 
@@ -129,7 +129,7 @@ This event is sent approximately every 100ms while playing. It should contain th
  **Param 2**: `offset`
 ___
 
-#### End
+### End
 
 This event is sent when the book has come to an end.
 
@@ -139,7 +139,7 @@ This event is sent when the book has come to an end.
 
 ---
 
-#### Download progress
+### Download progress
 
 This event is sent every second.
 
@@ -151,7 +151,7 @@ This event is sent every second.
 
 ---
 
-#### Download failed
+### Download failed
 
 This event is sent when the download fails. This does not mean that the download was interrupted, but that the book, for some reason, could not be downloaded.
 
@@ -163,7 +163,7 @@ This event is sent when the download fails. This does not mean that the download
 
 ---
 
-#### Download completed
+### Download completed
 
 This event is sent when the download is completed.
 
