@@ -1,0 +1,125 @@
+# Design document for LYT 3
+
+*Revision 2.*
+
+LYT 3 is intended to be a hybrid app that can either run in a browser using JavaScript and some HTML5 elements or as an app on either iOS or Android. This is accomplished by keeping much of the complex logic in JavaScript, using a small native "shell" on the two platforms that provides various basic services. Those services are exposed in JavaScript through an API, hereafter named the native bridge API.
+
+
+## Native bridge API
+
+
+### setBook(bookData)
+
+Saves a simplified bookData structure for the provided bookId.
+
+bookData:
+
+    {
+      'title': <book title>,
+      'id': <book id>,
+      'playlist': [
+        [ <url1>, <start1>, <end1> ],
+        [ <url2>, <start2>, <end2> ],
+        ...
+      ],
+      'navigation': [
+        {
+          'name': <chapter name>,
+          'offset': <offset>,
+          'subsections': [
+            {
+              'name': <section name>,
+              'offset': <offset>,
+              'subsections': [ ... ]
+            },
+            ...
+          ]
+        },
+        ...
+      ]
+
+
+### clearBook(bookId)
+
+Removes bookdata structure for the provided bookId from native app. This call will also remove any related cache files.
+
+Possible errors:
+ * No such book.
+
+
+### getBooks()
+
+Returns the list of books that has been provided by setBook() above:
+
+    [
+      {
+         'id': <book id>,
+         'cached': <cached>
+      }
+    ]
+
+<cached> is just a boolean.
+
+### play(bookId, offset)
+
+Starts playback of the book with the provided bookId at the given offset.
+
+To fast forward to another part of the book, it is allowed to call this method again without calling stop() first.
+
+Possible errors:
+ * No such book.
+ * Offset out of range.
+
+Events:
+ * Timeupdate.
+ * End.
+
+
+### stop()
+
+Stops any playback in progress. It is not an error to call this if no playback is in progress.
+
+
+### cacheBook(bookId)
+
+Downloads book for offline playback.
+
+Possible errors:
+ * No such book.
+
+Events:
+ * Download progress.
+ * Dowload failed.
+ * Download completed.
+
+
+### clearBookCache(bookId)
+
+Clears cached data for the provided bookId.
+
+Possible errors:
+ * No such book.
+
+
+### getEvents()
+
+Polling mechanism for getting events provided by the native bridge API. This is provided because it is impossible for the native app to broadcast normal JavaScript events. The events described in the methods above are available through this call.
+
+Returns a list with the following structure:
+
+    [
+      [<event name>, <parameter 1>, <parameter 2>, ... ],
+      ...
+    ]
+
+<parameter 1> and so on are optional. <event name> is mandatory.
+
+
+### Events
+
+#### Timeupdate
+
+This event is sent approximately every 100ms while playing. It should contain the following data:
+
+ * Name of file currently playing.
+ * Offset in file.
