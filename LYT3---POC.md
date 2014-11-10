@@ -18,8 +18,8 @@ bookData:
       'title': <book title>,
       'id': <book id>,
       'playlist': [
-        [ <url1>, <start1>, <end1> ],
-        [ <url2>, <start2>, <end2> ],
+        { 'url': <url1>, 'start':<start1>, 'end': <end1> },
+        { 'url': <url2>, 'start':<start2>, 'end': <end2> },
         ...
       ],
       'navigation': [
