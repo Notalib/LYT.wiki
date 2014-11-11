@@ -26,14 +26,6 @@ bookData:
         {
           'name': <chapter name>,
           'offset': <offset>,
-          'subsections': [
-            {
-              'name': <section name>,
-              'offset': <offset>,
-              'subsections': [ ... ]
-            },
-            ...
-          ]
         },
         ...
       ]
