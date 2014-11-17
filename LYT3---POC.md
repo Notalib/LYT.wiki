@@ -7,7 +7,7 @@ LYT 3 is intended to be a hybrid app that can either run in a browser using Java
 The embedded browser in iOS apps cannot directly expose JavaScript functions that executes in the
 native app. As a work-around the browser-logic can store function calls on a queue and notify the native app that queue has data by requesting the URL:
 
-    nota://notification
+    nota://signal
 
 This will be handled transparently from the perspective of the browser, since a JavaScript object doing this will be injected on iOS.  
 
@@ -54,7 +54,7 @@ Returns the list of books that has been provided by setBook() above:
       {
          'id': <book id>,
          'offset': <offset>,
-         'downladed': <downladed>
+         'downloaded': <downloaded>
       }
     ]
 
