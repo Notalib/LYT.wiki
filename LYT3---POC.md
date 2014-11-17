@@ -54,11 +54,11 @@ Returns the list of books that has been provided by setBook() above:
       {
          'id': <book id>,
          'offset': <offset>,
-         'cached': <cached>
+         'downladed': <downladed>
       }
     ]
 
-<cached> is just a boolean.
+<downloaded> is just a boolean.
 <offset> is what the device thinks is the current offset for the book. This may be different from backend, as one or more books may have been played while the phone was offline.
 
 ### `play(bookId, offset)`
