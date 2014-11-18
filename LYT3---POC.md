@@ -103,7 +103,7 @@ Possible errors:
 
 ### `getEvents()`
 
-Polling mechanism for getting events provided by the native bridge API. This is provided because it is impossible for the native app to broadcast normal JavaScript events. The events described in the methods above are available through this call.
+Polling mechanism for getting events provided by the native bridge API. This is provided because it is sometimes impossible for the native app to broadcast normal JavaScript events. The events described in the methods above are available through this call.
 
 Returns a list with the following structure:
 
