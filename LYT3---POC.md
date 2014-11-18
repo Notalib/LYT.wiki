@@ -2,7 +2,7 @@
 
 *Revision 3.*
 
-LYT 3 is intended to be a hybrid app that can either run in a browser using JavaScript and some HTML5 elements or as an app on either iOS or Android. This is accomplished by keeping much of the complex logic in JavaScript, using a small native "shell" on the two platforms that provides various basic services. Those services are exposed in JavaScript through an API, hereafter named the native bridge API.
+LYT 3 is intended to be a hybrid app that can either run in a browser using JavaScript and some HTML5 elements or as an app on either iOS or Android. This is accomplished by keeping much of the complex logic in JavaScript, using a small native "shell" on the two platforms that provides various basic services. Those services are exposed in JavaScript through an API, hereafter named the native bridge API. The bridge is a global variable `window.lytBridge`.
 
 The embedded browser in iOS apps cannot directly expose JavaScript functions that executes in the
 native app. As a work-around the browser-logic can store function calls on a queue and notify the native app that queue has data by requesting the URL:
