@@ -114,6 +114,10 @@ Returns a list with the following structure:
 
 <parameter 1> and so on are optional. <event name> is mandatory.
 
+### `lytHandleEvent(eventName, parameter1, parameter2, ...)`
+
+When we do not resolve to polling the native layer will deliver events with the following function
+that must be defined in the web-layer. 
 
 ## Events
 
