@@ -83,6 +83,8 @@ Pauses any playback in progress. It is not an error to call this if no playback 
 
 The only difference between `stop()` and `pause()` is the semantics. Stop indicates that the user wants to stop playing this book, and might never return, while pause indicates a temporary pause.
 
+This might offer different cache choices.
+
 ### `cacheBook(bookId)`
 
 Downloads book for offline playback.
