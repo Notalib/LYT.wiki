@@ -146,6 +146,18 @@ This event is sent when the book has come to an end.
 
 ---
 
+### Play failed
+
+This event is sent when playing the book failed
+
+**Name**: `play-failed`
+
+**Param 1**: `bookId`
+
+**Param 2**: `reason`
+
+---
+
 ### Download progress
 
 This event is sent every second.
