@@ -77,6 +77,11 @@ Events:
 
 Stops any playback in progress. It is not an error to call this if no playback is in progress.
 
+### `pause()`
+
+Pauses any playback in progress. It is not an error to call this if no playback is in progress.
+
+The only difference between `stop()` and `pause()` is the semantics. Stop indicates that the user wants to stop playing this book, and might never return, while pause indicates a temporary pause.
 
 ### `cacheBook(bookId)`
 
