@@ -59,9 +59,11 @@ Returns the list of books that has been provided by setBook() above:
 <downloaded> is just a boolean.
 <offset> is what the device thinks is the current offset for the book. This may be different from backend, as one or more books may have been played while the phone was offline.
 
-### `play(bookId, offset)`
+### `play(bookId[, offset])`
 
 Starts playback of the book with the provided bookId at the given offset.
+
+If offset is undefined, resume from last known position.
 
 To fast forward to another part of the book, it is allowed to call this method again without calling stop() first.
 
