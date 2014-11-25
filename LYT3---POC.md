@@ -12,9 +12,10 @@ which will be handled transparently from the perspective of the browser, since a
 ## Native bridge API
 
 
-###`setBook(bookData)`
+###`setBook(JSON.stringify(bookData))`
 
 Saves a simplified bookData structure for the provided bookId.
+(Most be stringified to JSON)
 
 bookData:
 
