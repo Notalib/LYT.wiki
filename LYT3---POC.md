@@ -149,6 +149,16 @@ This event is sent when the book has come to an end.
 
 ---
 
+### Stop
+
+This event is sent when the book is stopped by the user.
+
+**Name**: `play-stop`
+
+**Param 1**: `bookId`
+
+---
+
 ### Play failed
 
 This event is sent when playing the book failed
