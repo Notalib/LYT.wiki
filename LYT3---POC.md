@@ -183,6 +183,16 @@ This event is sent every second.
 
 ---
 
+### Download cancelled
+
+This event is sent when user cancels the download.
+
+**Name**: `download-cancelled`
+
+**Param 1**: `book id`
+
+---
+
 ### Download failed
 
 This event is sent when the download fails. This does not mean that the download was interrupted, but that the book, for some reason, could not be downloaded.
