@@ -204,3 +204,13 @@ This event is sent when the download is completed.
 **Param 1**: `bookId`
 
 **Param 2**: `timestamp`
+
+---
+
+### Connectivity changed
+
+This event is sent when the conectivity is changed
+
+**Name**: `connectivity-changed`
+
+**Param 1**: `online` (boolean)
