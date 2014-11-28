@@ -100,6 +100,12 @@ Events:
  * Dowload failed.
  * Download completed.
 
+### `cancelBookCache(bookId)`
+
+Stops downloading book cache but leave existing cache untouched.
+
+Possible errors:
+ * No such book.
 
 ### `clearBookCache(bookId)`
 
