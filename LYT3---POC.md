@@ -100,7 +100,7 @@ Events:
  * Dowload failed.
  * Download completed.
 
-### `cancelBookCache(bookId)`
+### `cancelBookCaching(bookId)`
 
 Stops downloading book cache but leave existing cache untouched.
 
