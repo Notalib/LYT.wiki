@@ -75,6 +75,21 @@ Events:
  * Timeupdate.
  * End.
 
+### `seek(bookId[, offset])`
+
+Seeks to the given offset without altering the play/pause state.
+
+If offset is undefined, seek to last known position.
+
+To fast forward to another part of the book, it is allowed to call this method again without calling stop() first.
+
+Possible errors:
+ * No such book.
+ * Offset out of range.
+
+Events:
+ * Timeupdate.
+ * End.
 
 ### `stop()`
 
@@ -143,6 +158,8 @@ This event is sent approximately every 100ms while playing. It should contain th
  **Param 1**: `bookId`
 
  **Param 2**: `offset`
+
+ **Param 3**: `paused`
 ___
 
 ### End
